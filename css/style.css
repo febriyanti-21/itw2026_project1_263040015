@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -161,6 +160,13 @@ body {
     align-items: center;
 }
 
+.image-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
 .avatar {
     width: 180px;
     height: 220px;
@@ -235,6 +241,14 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+.about-visual img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
 }
 
 .about-initial {
@@ -319,14 +333,16 @@ body {
 }
 
 .education-icon {
-    width: 35%;
-    height: 180px;
-    background-color: #9d3268;
+   overflow:hidden;
+   border-radius:50%;
+}
+
+.education-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 65px;
+    display: block;
 }
 
 .education-list {
