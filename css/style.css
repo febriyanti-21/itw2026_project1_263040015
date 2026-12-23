@@ -40,9 +40,11 @@ body {
     margin: 20px auto;
     width: 90%;
     padding: 15px 20px;
+    margin-bottom: 24px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
 }
 
 .logo {
