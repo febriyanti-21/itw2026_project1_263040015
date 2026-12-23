@@ -31,6 +31,7 @@ body {
 }
 
 .navbar {
+    position: sticky;
     background-color: #f8c5d5;
     margin: 20px auto;
     width: 90%;
