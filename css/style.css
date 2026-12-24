@@ -266,6 +266,14 @@ body {
     flex: 1;
 }
 
+.about-info h4 {
+     color: white;
+    font-size: 22px;
+    line-height: 1.5;
+    margin-bottom: 35px;
+    max-width: 850px;
+}
+
 .about-info h3 {
     color: #ed8eb5;
     margin-bottom: 10px;
@@ -275,6 +283,17 @@ body {
     color: #c5c5d1;
     font-size: 11px;
     line-height: 1.8;
+    margin-top: 0;
+}
+
+.about-quote h4 {
+    color: lightblue;
+    font-size: 15px;
+    font-style: italic;
+    font-weight: normal;
+    line-height: 1.8;
+    margin: 0;
+    text-align: left;
 }
 
 .stats {
